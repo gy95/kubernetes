@@ -18,7 +18,7 @@ package secret
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"reflect"

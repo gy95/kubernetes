@@ -21,7 +21,7 @@ package fsquota
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"strings"
 	"testing"

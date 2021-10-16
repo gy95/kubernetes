@@ -20,7 +20,7 @@ import (
 	"context"
 	"crypto/tls"
 	"encoding/json"
-	"io/ioutil"
+	
 	"net"
 	"net/http"
 	"net/http/httptest"

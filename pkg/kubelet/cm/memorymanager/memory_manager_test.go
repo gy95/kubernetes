@@ -18,7 +18,7 @@ package memorymanager
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"reflect"
 	"strings"

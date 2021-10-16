@@ -17,7 +17,7 @@ limitations under the License.
 package config
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

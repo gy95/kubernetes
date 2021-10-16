@@ -22,7 +22,7 @@ package kubenet
 import (
 	"context"
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"strings"
 	"sync"

@@ -18,7 +18,7 @@ package kuberuntime
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"regexp"

@@ -17,7 +17,7 @@ limitations under the License.
 package admission
 
 import (
-	"io/ioutil"
+	
 	"net/http"
 	"time"
 

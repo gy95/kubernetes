@@ -21,7 +21,7 @@ package subpath
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"os"
 	"path/filepath"

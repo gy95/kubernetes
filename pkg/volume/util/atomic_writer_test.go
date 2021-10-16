@@ -21,7 +21,7 @@ package util
 
 import (
 	"encoding/base64"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"reflect"

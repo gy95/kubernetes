@@ -20,7 +20,7 @@ limitations under the License.
 package volume_test
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

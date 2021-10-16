@@ -18,7 +18,7 @@ package git_repo
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"path/filepath"
 	"strings"
 

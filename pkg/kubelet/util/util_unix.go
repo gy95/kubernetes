@@ -22,7 +22,7 @@ package util
 import (
 	"context"
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"net/url"
 	"os"

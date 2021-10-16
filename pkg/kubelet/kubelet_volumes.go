@@ -18,7 +18,7 @@ package kubelet
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"path/filepath"
 	"syscall"
 

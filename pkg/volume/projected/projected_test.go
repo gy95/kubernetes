@@ -18,7 +18,7 @@ package projected
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"reflect"

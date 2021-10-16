@@ -20,7 +20,7 @@ limitations under the License.
 package util
 
 import (
-	"io/ioutil"
+	
 	"math/rand"
 	"net"
 	"os"

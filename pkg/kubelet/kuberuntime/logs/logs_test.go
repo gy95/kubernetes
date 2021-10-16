@@ -19,7 +19,7 @@ package logs
 import (
 	"bytes"
 	"context"
-	"io/ioutil"
+	
 	apitesting "k8s.io/cri-api/pkg/apis/testing"
 	"k8s.io/utils/pointer"
 	"os"

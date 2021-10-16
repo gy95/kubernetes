@@ -17,7 +17,7 @@ limitations under the License.
 package plugin
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"reflect"
 	"testing"

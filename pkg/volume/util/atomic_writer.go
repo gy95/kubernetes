@@ -19,7 +19,7 @@ package util
 import (
 	"bytes"
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path"
 	"path/filepath"

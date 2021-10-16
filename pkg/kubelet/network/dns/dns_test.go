@@ -18,7 +18,7 @@ package dns
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"os"
 	"strconv"

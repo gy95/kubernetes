@@ -18,7 +18,7 @@ package pluginmanager
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"reflect"

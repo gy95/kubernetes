@@ -21,7 +21,7 @@ package kubelet
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

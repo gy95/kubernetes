@@ -17,7 +17,7 @@ limitations under the License.
 package state
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"reflect"
 	"strings"

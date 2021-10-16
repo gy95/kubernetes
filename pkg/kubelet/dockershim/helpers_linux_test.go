@@ -21,7 +21,7 @@ package dockershim
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

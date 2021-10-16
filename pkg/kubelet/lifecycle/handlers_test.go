@@ -18,7 +18,7 @@ package lifecycle
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"net/http"
 	"reflect"
 	"strings"

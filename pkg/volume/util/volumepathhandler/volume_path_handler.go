@@ -18,7 +18,7 @@ package volumepathhandler
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 

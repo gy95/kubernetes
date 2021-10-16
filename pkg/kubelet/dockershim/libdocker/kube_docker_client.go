@@ -26,7 +26,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
-	"io/ioutil"
+	
 	"regexp"
 	"sync"
 	"time"

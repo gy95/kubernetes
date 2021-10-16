@@ -22,7 +22,7 @@ package common
 import (
 	"bufio"
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"os/exec"
 	"regexp"

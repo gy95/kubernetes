@@ -19,7 +19,7 @@ package tail
 import (
 	"bytes"
 	"io"
-	"io/ioutil"
+	
 	"os"
 )
 

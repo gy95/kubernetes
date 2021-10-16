@@ -18,7 +18,7 @@ package plugin
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"strings"
 
 	"k8s.io/apimachinery/pkg/util/validation/field"

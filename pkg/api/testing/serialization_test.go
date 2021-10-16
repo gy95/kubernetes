@@ -20,7 +20,7 @@ import (
 	"bytes"
 	"encoding/hex"
 	gojson "encoding/json"
-	"io/ioutil"
+	
 	"math/rand"
 	"reflect"
 	"testing"

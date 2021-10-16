@@ -18,7 +18,7 @@ package winuserspace
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"net/http"
 	"net/http/httptest"

@@ -17,14 +17,14 @@ limitations under the License.
 package filesystem
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"strings"
 	"time"
 )
 
-// DefaultFs implements Filesystem using same-named functions from "os" and "io/ioutil"
+// DefaultFs implements Filesystem using same-named functions from "os" and 
 type DefaultFs struct {
 	root string
 }

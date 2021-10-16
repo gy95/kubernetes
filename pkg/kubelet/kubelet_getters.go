@@ -19,7 +19,7 @@ package kubelet
 import (
 	"context"
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"path/filepath"
 

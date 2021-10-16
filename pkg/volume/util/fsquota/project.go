@@ -22,7 +22,7 @@ package fsquota
 import (
 	"bufio"
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"regexp"

@@ -19,7 +19,7 @@ package pluginwatcher
 import (
 	"flag"
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"sync"
 	"testing"

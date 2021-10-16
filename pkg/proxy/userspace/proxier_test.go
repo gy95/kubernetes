@@ -18,7 +18,7 @@ package userspace
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"net"
 	"net/http"
 	"net/http/httptest"

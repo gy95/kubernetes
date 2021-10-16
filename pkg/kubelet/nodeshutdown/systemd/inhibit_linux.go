@@ -21,7 +21,7 @@ package systemd
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"syscall"

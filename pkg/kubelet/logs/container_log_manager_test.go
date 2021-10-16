@@ -20,7 +20,7 @@ import (
 	"bytes"
 	"fmt"
 	"io"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

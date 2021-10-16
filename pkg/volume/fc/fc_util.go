@@ -18,7 +18,7 @@ package fc
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"regexp"

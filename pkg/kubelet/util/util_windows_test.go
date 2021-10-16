@@ -21,7 +21,7 @@ package util
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"math/rand"
 	"net"
 	"os"

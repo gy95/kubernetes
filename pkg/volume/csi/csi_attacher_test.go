@@ -19,7 +19,7 @@ package csi
 import (
 	"context"
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"os/user"
 	"path/filepath"

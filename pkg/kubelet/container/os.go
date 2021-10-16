@@ -17,7 +17,7 @@ limitations under the License.
 package container
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"time"

@@ -24,7 +24,7 @@ import (
 	"testing"
 	"time"
 
-	"io/ioutil"
+	
 	"os"
 
 	cadvisorapi "github.com/google/cadvisor/info/v1"

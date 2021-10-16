@@ -18,7 +18,7 @@ package downwardapi
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"path/filepath"
 	"testing"

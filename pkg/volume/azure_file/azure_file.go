@@ -21,7 +21,7 @@ package azure_file
 
 import (
 	"fmt"
-	"io/ioutil"
+	
 	"os"
 	"runtime"
 	"time"

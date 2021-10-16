@@ -20,7 +20,7 @@ limitations under the License.
 package hostutil
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"testing"
 )

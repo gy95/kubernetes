@@ -20,7 +20,7 @@ limitations under the License.
 package cm
 
 import (
-	"io/ioutil"
+	
 	"os"
 	"path"
 	"testing"
