@@ -842,7 +842,7 @@ func getOpenAPISpecFromFile() (*spec.Swagger, error) {
 	if err != nil {
 		return nil, err
 	}
-	byteSpec, err := ioutil.ReadFile(path)
+	byteSpec, err := os.ReadFile(path)
 	if err != nil {
 		return nil, err
 	}

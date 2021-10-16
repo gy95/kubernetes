@@ -104,13 +104,13 @@ func TestEdit(t *testing.T) {
 		}
 
 		inputFile := filepath.Join("testdata", "testcase-"+name, step.Input)
-		expectedInput, err := ioutil.ReadFile(inputFile)
+		expectedInput, err := os.ReadFile(inputFile)
 		if err != nil {
 			t.Fatalf("%s, step %d: %v", name, i, err)
 		}
 
 		outputFile := filepath.Join("testdata", "testcase-"+name, step.Output)
-		resultingOutput, err := ioutil.ReadFile(outputFile)
+		resultingOutput, err := os.ReadFile(outputFile)
 		if err != nil {
 			t.Fatalf("%s, step %d: %v", name, i, err)
 		}
@@ -201,7 +201,7 @@ func TestEdit(t *testing.T) {
 			name = testcaseName
 			testcase = EditTestCase{}
 			testcaseDir := filepath.Join("testdata", "testcase-"+name)
-			testcaseData, err := ioutil.ReadFile(filepath.Join(testcaseDir, "test.yaml"))
+			testcaseData, err := os.ReadFile(filepath.Join(testcaseDir, "test.yaml"))
 			if err != nil {
 				t.Fatalf("%s: %v", name, err)
 			}
