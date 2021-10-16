@@ -121,8 +121,8 @@ func TestRunAccessCheck(t *testing.T) {
 
 	for _, test := range tests {
 		t.Run(test.name, func(t *testing.T) {
-			test.o.Out = ioutil.Discard
-			test.o.ErrOut = ioutil.Discard
+			test.o.Out = io.Discard
+			test.o.ErrOut = io.Discard
 
 			tf := cmdtesting.NewTestFactory().WithNamespace("test")
 			defer tf.Cleanup()
