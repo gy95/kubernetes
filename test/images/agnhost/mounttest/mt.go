@@ -164,7 +164,7 @@ func readWriteNewFile(path string, perm os.FileMode) error {
 		return nil
 	}
 
-	err := ioutil.WriteFile(path, []byte(initialContent), perm)
+	err := os.WriteFile(path, []byte(initialContent), perm)
 	if err != nil {
 		fmt.Printf("error writing new file %q: %v\n", path, err)
 		return err

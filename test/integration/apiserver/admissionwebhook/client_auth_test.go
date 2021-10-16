@@ -90,7 +90,7 @@ func testWebhookClientAuth(t *testing.T, enableAggregatorRouting bool) {
 	}
 	defer os.Remove(kubeConfigFile.Name())
 
-	if err := ioutil.WriteFile(kubeConfigFile.Name(), []byte(`
+	if err := os.WriteFile(kubeConfigFile.Name(), []byte(`
 apiVersion: v1
 kind: Config
 users:
@@ -116,7 +116,7 @@ users:
 	}
 	defer os.Remove(admissionConfigFile.Name())
 
-	if err := ioutil.WriteFile(admissionConfigFile.Name(), []byte(`
+	if err := os.WriteFile(admissionConfigFile.Name(), []byte(`
 apiVersion: apiserver.k8s.io/v1alpha1
 kind: AdmissionConfiguration
 plugins:

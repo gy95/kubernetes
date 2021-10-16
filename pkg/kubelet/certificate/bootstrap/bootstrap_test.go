@@ -105,7 +105,7 @@ users:
 	if err != nil {
 		t.Fatal(err)
 	}
-	ioutil.WriteFile(filevalid.Name(), testDataValid, os.FileMode(0755))
+	os.WriteFile(filevalid.Name(), testDataValid, os.FileMode(0755))
 
 	testDataInvalid := []byte(`
 apiVersion: v1
@@ -145,7 +145,7 @@ users:
 	if err != nil {
 		t.Fatal(err)
 	}
-	ioutil.WriteFile(fileinvalid.Name(), testDataInvalid, os.FileMode(0755))
+	os.WriteFile(fileinvalid.Name(), testDataInvalid, os.FileMode(0755))
 
 	testDatabootstrap := []byte(`
 apiVersion: v1
@@ -182,7 +182,7 @@ users:
 	if err != nil {
 		t.Fatal(err)
 	}
-	ioutil.WriteFile(fileboot.Name(), testDatabootstrap, os.FileMode(0755))
+	os.WriteFile(fileboot.Name(), testDatabootstrap, os.FileMode(0755))
 
 	dir, err := os.MkdirTemp(fileDir, "k8s-test-certstore-current")
 	if err != nil {
@@ -321,7 +321,7 @@ users:
 		t.Fatal(err)
 	}
 	defer os.Remove(f.Name())
-	ioutil.WriteFile(f.Name(), testData, os.FileMode(0755))
+	os.WriteFile(f.Name(), testData, os.FileMode(0755))
 
 	config, err := loadRESTClientConfig(f.Name())
 	if err != nil {

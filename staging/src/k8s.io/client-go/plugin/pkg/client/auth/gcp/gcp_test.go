@@ -181,7 +181,7 @@ func Test_tokenSource_applicationDefaultCredentials(t *testing.T) {
 	}
 	fakeTokenFile.Close()
 	defer os.Remove(fakeTokenFile.Name())
-	if err := ioutil.WriteFile(fakeTokenFile.Name(), []byte(`{"type":"service_account"}`), 0600); err != nil {
+	if err := os.WriteFile(fakeTokenFile.Name(), []byte(`{"type":"service_account"}`), 0600); err != nil {
 		t.Fatalf("failed to write to fake token file: %+v", err)
 	}
 

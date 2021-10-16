@@ -91,7 +91,7 @@ func TestApplyToFallback(t *testing.T) {
 	}
 	defer os.Remove(f.Name())
 
-	if err := ioutil.WriteFile(f.Name(), []byte(`
+	if err := os.WriteFile(f.Name(), []byte(`
 apiVersion: v1
 kind: Config
 clusters:

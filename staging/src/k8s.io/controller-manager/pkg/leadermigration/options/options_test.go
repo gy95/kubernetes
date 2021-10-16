@@ -110,7 +110,7 @@ controllerLeaders: []
 					t.Fatal(err)
 				}
 				defer os.Remove(configFile.Name())
-				err = ioutil.WriteFile(configFile.Name(), []byte(tc.configContent), os.FileMode(0755))
+				err = os.WriteFile(configFile.Name(), []byte(tc.configContent), os.FileMode(0755))
 				if err != nil {
 					t.Fatal(err)
 				}

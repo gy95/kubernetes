@@ -189,7 +189,7 @@ func writeHostsFile(filename string, cfg string) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	return tmpdir, ioutil.WriteFile(filepath.Join(tmpdir, filename), []byte(cfg), 0644)
+	return tmpdir, os.WriteFile(filepath.Join(tmpdir, filename), []byte(cfg), 0644)
 }
 
 func TestManagedHostsFileContent(t *testing.T) {

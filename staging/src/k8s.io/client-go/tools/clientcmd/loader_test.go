@@ -135,7 +135,7 @@ func TestErrorReadingFile(t *testing.T) {
 	commandLineFile, _ := os.CreateTemp("", "")
 	defer os.Remove(commandLineFile.Name())
 
-	if err := ioutil.WriteFile(commandLineFile.Name(), []byte("bogus value"), 0644); err != nil {
+	if err := os.WriteFile(commandLineFile.Name(), []byte("bogus value"), 0644); err != nil {
 		t.Fatalf("Error creating tempfile: %v", err)
 	}
 
@@ -283,7 +283,7 @@ func TestDuplicateClusterName(t *testing.T) {
 	configFile, _ := os.CreateTemp("", "")
 	defer os.Remove(configFile.Name())
 
-	err := ioutil.WriteFile(configFile.Name(), []byte(`
+	err := os.WriteFile(configFile.Name(), []byte(`
 kind: Config
 apiVersion: v1
 clusters:
@@ -325,7 +325,7 @@ func TestDuplicateContextName(t *testing.T) {
 	configFile, _ := os.CreateTemp("", "")
 	defer os.Remove(configFile.Name())
 
-	err := ioutil.WriteFile(configFile.Name(), []byte(`
+	err := os.WriteFile(configFile.Name(), []byte(`
 kind: Config
 apiVersion: v1
 clusters:
@@ -367,7 +367,7 @@ func TestDuplicateUserName(t *testing.T) {
 	configFile, _ := os.CreateTemp("", "")
 	defer os.Remove(configFile.Name())
 
-	err := ioutil.WriteFile(configFile.Name(), []byte(`
+	err := os.WriteFile(configFile.Name(), []byte(`
 kind: Config
 apiVersion: v1
 clusters:
@@ -407,7 +407,7 @@ func TestDuplicateExtensionName(t *testing.T) {
 	configFile, _ := os.CreateTemp("", "")
 	defer os.Remove(configFile.Name())
 
-	err := ioutil.WriteFile(configFile.Name(), []byte(`
+	err := os.WriteFile(configFile.Name(), []byte(`
 kind: Config
 apiVersion: v1
 clusters:
