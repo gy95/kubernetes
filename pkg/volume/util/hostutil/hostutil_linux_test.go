@@ -226,7 +226,7 @@ func TestGetFileType(t *testing.T) {
 			"File Test",
 			FileTypeFile,
 			func() (string, string, error) {
-				tempFile, err := ioutil.TempFile("", "test-get-filetype")
+				tempFile, err := os.CreateTemp("", "test-get-filetype")
 				if err != nil {
 					return "", "", err
 				}

@@ -33,7 +33,7 @@ import (
 
 func TestReadAdmissionConfiguration(t *testing.T) {
 	// create a place holder file to hold per test config
-	configFile, err := ioutil.TempFile("", "admission-plugin-config")
+	configFile, err := os.CreateTemp("", "admission-plugin-config")
 	if err != nil {
 		t.Fatalf("unexpected err: %v", err)
 	}
@@ -203,7 +203,7 @@ func TestReadAdmissionConfiguration(t *testing.T) {
 
 func TestEmbeddedConfiguration(t *testing.T) {
 	// create a place holder file to hold per test config
-	configFile, err := ioutil.TempFile("", "admission-plugin-config")
+	configFile, err := os.CreateTemp("", "admission-plugin-config")
 	if err != nil {
 		t.Fatalf("unexpected err: %v", err)
 	}

@@ -323,7 +323,7 @@ func TestCompressLog(t *testing.T) {
 	require.NoError(t, err)
 	defer os.RemoveAll(dir)
 
-	testFile, err := ioutil.TempFile(dir, "test-rotate-latest-log")
+	testFile, err := os.CreateTemp(dir, "test-rotate-latest-log")
 	require.NoError(t, err)
 	defer testFile.Close()
 	testContent := "test log content"
@@ -387,7 +387,7 @@ func TestRotateLatestLog(t *testing.T) {
 		if test.runtimeError != nil {
 			f.InjectError("ReopenContainerLog", test.runtimeError)
 		}
-		testFile, err := ioutil.TempFile(dir, "test-rotate-latest-log")
+		testFile, err := os.CreateTemp(dir, "test-rotate-latest-log")
 		require.NoError(t, err)
 		defer testFile.Close()
 		testLog := testFile.Name()

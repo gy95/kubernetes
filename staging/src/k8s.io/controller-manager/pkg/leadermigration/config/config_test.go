@@ -114,7 +114,7 @@ controllerLeaders:
 
 	for _, tc := range testCases {
 		t.Run(tc.name, func(t *testing.T) {
-			configFile, err := ioutil.TempFile("", tc.name)
+			configFile, err := os.CreateTemp("", tc.name)
 			if err != nil {
 				t.Fatal(err)
 			}

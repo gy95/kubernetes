@@ -49,7 +49,7 @@ func setupServerCert(namespaceName, serviceName string) *certContext {
 	if err != nil {
 		framework.Failf("Failed to create CA cert for apiserver %v", err)
 	}
-	caCertFile, err := ioutil.TempFile(certDir, "ca.crt")
+	caCertFile, err := os.CreateTemp(certDir, "ca.crt")
 	if err != nil {
 		framework.Failf("Failed to create a temp file for ca cert generation %v", err)
 	}
@@ -71,11 +71,11 @@ func setupServerCert(namespaceName, serviceName string) *certContext {
 	if err != nil {
 		framework.Failf("Failed to create cert%v", err)
 	}
-	certFile, err := ioutil.TempFile(certDir, "server.crt")
+	certFile, err := os.CreateTemp(certDir, "server.crt")
 	if err != nil {
 		framework.Failf("Failed to create a temp file for cert generation %v", err)
 	}
-	keyFile, err := ioutil.TempFile(certDir, "server.key")
+	keyFile, err := os.CreateTemp(certDir, "server.key")
 	if err != nil {
 		framework.Failf("Failed to create a temp file for key generation %v", err)
 	}

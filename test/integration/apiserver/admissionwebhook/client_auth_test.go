@@ -84,7 +84,7 @@ func testWebhookClientAuth(t *testing.T, enableAggregatorRouting bool) {
 		t.Fatal(err)
 	}
 
-	kubeConfigFile, err := ioutil.TempFile("", "admission-config.yaml")
+	kubeConfigFile, err := os.CreateTemp("", "admission-config.yaml")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -110,7 +110,7 @@ users:
 		t.Fatal(err)
 	}
 
-	admissionConfigFile, err := ioutil.TempFile("", "admission-config.yaml")
+	admissionConfigFile, err := os.CreateTemp("", "admission-config.yaml")
 	if err != nil {
 		t.Fatal(err)
 	}

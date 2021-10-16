@@ -115,7 +115,7 @@ q2bbtE7r1JMK+/sQA5sNAp+7Vdc3psr1OaNzyTyuhTECyRdFKXm63cMnGg==
 )
 
 func TestReadPrivateKey(t *testing.T) {
-	f, err := ioutil.TempFile("", "")
+	f, err := os.CreateTemp("", "")
 	if err != nil {
 		t.Fatalf("error creating tmpfile: %v", err)
 	}
@@ -148,7 +148,7 @@ func TestReadPrivateKey(t *testing.T) {
 }
 
 func TestReadPublicKeys(t *testing.T) {
-	f, err := ioutil.TempFile("", "")
+	f, err := os.CreateTemp("", "")
 	if err != nil {
 		t.Fatalf("error creating tmpfile: %v", err)
 	}

@@ -101,7 +101,7 @@ users:
     client-key: mycertvalid.key
 
 `)
-	filevalid, err := ioutil.TempFile(fileDir, "kubeconfigvalid")
+	filevalid, err := os.CreateTemp(fileDir, "kubeconfigvalid")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -141,7 +141,7 @@ users:
     client-key: mycertinvalid.key
 
 `)
-	fileinvalid, err := ioutil.TempFile(fileDir, "kubeconfiginvalid")
+	fileinvalid, err := os.CreateTemp(fileDir, "kubeconfiginvalid")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -178,7 +178,7 @@ users:
   user:
    token: mytoken-b
 `)
-	fileboot, err := ioutil.TempFile(fileDir, "kubeconfig")
+	fileboot, err := os.CreateTemp(fileDir, "kubeconfig")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -316,7 +316,7 @@ users:
   user:
     token: mytoken-b
 `)
-	f, err := ioutil.TempFile("", "kubeconfig")
+	f, err := os.CreateTemp("", "kubeconfig")
 	if err != nil {
 		t.Fatal(err)
 	}

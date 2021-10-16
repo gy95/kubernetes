@@ -465,7 +465,7 @@ func setupEnvFile(lines [][]string) func(*testing.T, *ConfigMapOptions) func() {
 		files := []*os.File{}
 		filenames := configMapOptions.EnvFileSources
 		for _, filename := range filenames {
-			file, err := ioutil.TempFile("", filename)
+			file, err := os.CreateTemp("", filename)
 			if err != nil {
 				t.Errorf("unexpected error: %v", err)
 			}

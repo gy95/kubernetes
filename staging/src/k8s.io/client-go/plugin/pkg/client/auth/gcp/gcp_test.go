@@ -160,7 +160,7 @@ func Test_tokenSource_cmdCannotBeUsedWithScopes(t *testing.T) {
 
 func Test_tokenSource_applicationDefaultCredentials_fails(t *testing.T) {
 	// try to use empty ADC file
-	fakeTokenFile, err := ioutil.TempFile("", "adctoken")
+	fakeTokenFile, err := os.CreateTemp("", "adctoken")
 	if err != nil {
 		t.Fatalf("failed to create fake token file: +%v", err)
 	}
@@ -175,7 +175,7 @@ func Test_tokenSource_applicationDefaultCredentials_fails(t *testing.T) {
 }
 
 func Test_tokenSource_applicationDefaultCredentials(t *testing.T) {
-	fakeTokenFile, err := ioutil.TempFile("", "adctoken")
+	fakeTokenFile, err := os.CreateTemp("", "adctoken")
 	if err != nil {
 		t.Fatalf("failed to create fake token file: +%v", err)
 	}

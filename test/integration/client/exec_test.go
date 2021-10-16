@@ -700,7 +700,7 @@ type execPlugin struct {
 
 func newExecPlugin(t *testing.T) *execPlugin {
 	t.Helper()
-	outputFile, err := ioutil.TempFile("", "kubernetes-client-exec-test-plugin-output-file-*")
+	outputFile, err := os.CreateTemp("", "kubernetes-client-exec-test-plugin-output-file-*")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -837,7 +837,7 @@ func startTestServer(t *testing.T) (result *kubeapiservertesting.TestServer, cli
 func writeTokenFile(t *testing.T, goodToken string) string {
 	t.Helper()
 
-	tokenFile, err := ioutil.TempFile("", "kubernetes-client-exec-test-token-file-*")
+	tokenFile, err := os.CreateTemp("", "kubernetes-client-exec-test-token-file-*")
 	if err != nil {
 		t.Fatal(err)
 	}

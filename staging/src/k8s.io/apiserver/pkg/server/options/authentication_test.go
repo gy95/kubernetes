@@ -85,7 +85,7 @@ func TestToAuthenticationRequestHeaderConfig(t *testing.T) {
 
 func TestApplyToFallback(t *testing.T) {
 
-	f, err := ioutil.TempFile("", "authkubeconfig")
+	f, err := os.CreateTemp("", "authkubeconfig")
 	if err != nil {
 		t.Fatal(err)
 	}

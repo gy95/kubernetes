@@ -287,7 +287,7 @@ func deployGmsaWebhook(f *framework.Framework, deployScriptPath string) (func(),
 func createGmsaCustomResource(ns string, crdManifestContents string) (func(), error) {
 	cleanUpFunc := func() {}
 
-	tempFile, err := ioutil.TempFile("", "")
+	tempFile, err := os.CreateTemp("", "")
 	if err != nil {
 		return cleanUpFunc, fmt.Errorf("unable to create temp file: %w", err)
 	}

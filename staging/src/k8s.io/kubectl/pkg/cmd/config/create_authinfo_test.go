@@ -454,7 +454,7 @@ func TestCreateAuthInfo(t *testing.T) {
 	test.run(t)
 }
 func (test createAuthInfoTest) run(t *testing.T) {
-	fakeKubeFile, err := ioutil.TempFile(os.TempDir(), "")
+	fakeKubeFile, err := os.CreateTemp(os.TempDir(), "")
 	if err != nil {
 		t.Fatalf("unexpected error: %v", err)
 	}

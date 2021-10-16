@@ -105,7 +105,7 @@ controllerLeaders: []
 			defer featuregatetesting.SetFeatureGateDuringTest(t, utilfeature.DefaultFeatureGate, features.ControllerManagerLeaderMigration, tc.enableFeatureGate)()
 			flags := tc.flags
 			if tc.configContent != "" {
-				configFile, err := ioutil.TempFile("", tc.name)
+				configFile, err := os.CreateTemp("", tc.name)
 				if err != nil {
 					t.Fatal(err)
 				}

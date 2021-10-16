@@ -104,9 +104,9 @@ func (fs *DefaultFs) TempDir(dir, prefix string) (string, error) {
 	return os.MkdirTemp(fs.prefix(dir), prefix)
 }
 
-// TempFile via ioutil.TempFile
+// TempFile via os.CreateTemp
 func (fs *DefaultFs) TempFile(dir, prefix string) (File, error) {
-	file, err := ioutil.TempFile(fs.prefix(dir), prefix)
+	file, err := os.CreateTemp(fs.prefix(dir), prefix)
 	if err != nil {
 		return nil, err
 	}

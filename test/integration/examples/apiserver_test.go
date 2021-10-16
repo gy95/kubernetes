@@ -274,7 +274,7 @@ func writeKubeConfigForWardleServerToKASConnection(t *testing.T, kubeClientConfi
 	}
 
 	adminKubeConfig := createKubeConfig(wardleToKASKubeClientConfig)
-	wardleToKASKubeConfigFile, _ := ioutil.TempFile("", "")
+	wardleToKASKubeConfigFile, _ := os.CreateTemp("", "")
 	if err := clientcmd.WriteToFile(*adminKubeConfig, wardleToKASKubeConfigFile.Name()); err != nil {
 		t.Fatal(err)
 	}
