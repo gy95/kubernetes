@@ -230,7 +230,7 @@ type pciDeviceInfo struct {
 func getPCIDeviceInfo(sysPCIDir string) ([]pciDeviceInfo, error) {
 	var pciDevs []pciDeviceInfo
 
-	entries, err := ioutil.ReadDir(sysPCIDir)
+	entries, err := os.ReadDir(sysPCIDir)
 	if err != nil {
 		return nil, err
 	}

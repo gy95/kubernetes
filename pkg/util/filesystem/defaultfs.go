@@ -113,9 +113,9 @@ func (fs *DefaultFs) TempFile(dir, prefix string) (File, error) {
 	return &defaultFile{file}, nil
 }
 
-// ReadDir via ioutil.ReadDir
+// ReadDir via os.ReadDir
 func (fs *DefaultFs) ReadDir(dirname string) ([]os.FileInfo, error) {
-	return ioutil.ReadDir(fs.prefix(dirname))
+	return os.ReadDir(fs.prefix(dirname))
 }
 
 // Walk via filepath.Walk

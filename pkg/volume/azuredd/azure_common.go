@@ -167,7 +167,7 @@ type ioHandler interface {
 type osIOHandler struct{}
 
 func (handler *osIOHandler) ReadDir(dirname string) ([]os.FileInfo, error) {
-	return ioutil.ReadDir(dirname)
+	return os.ReadDir(dirname)
 }
 
 func (handler *osIOHandler) WriteFile(filename string, data []byte, perm os.FileMode) error {

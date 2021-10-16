@@ -237,7 +237,7 @@ func importedGlobalVariableDeclaration(localVariables map[string]ast.Expr, impor
 			continue
 		}
 
-		files, err := ioutil.ReadDir(importDirectory)
+		files, err := os.ReadDir(importDirectory)
 		if err != nil {
 			fmt.Fprintf(os.Stderr, "failed to read import path directory %s with error %s, skipping\n", importDirectory, err)
 			continue
