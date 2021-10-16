@@ -180,7 +180,7 @@ func TestRunArgsFollowDashRules(t *testing.T) {
 					}
 					return &http.Response{
 						StatusCode: http.StatusOK,
-						Body:       ioutil.NopCloser(bytes.NewBuffer([]byte("{}"))),
+						Body:       io.NopCloser(bytes.NewBuffer([]byte("{}"))),
 					}, nil
 				}),
 			}

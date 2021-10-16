@@ -844,7 +844,7 @@ func (r *responseWrapperMock) DoRaw(context.Context) ([]byte, error) {
 }
 
 func (r *responseWrapperMock) Stream(context.Context) (io.ReadCloser, error) {
-	return ioutil.NopCloser(r.data), r.err
+	return io.NopCloser(r.data), r.err
 }
 
 type logTestMock struct {

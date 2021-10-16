@@ -153,7 +153,7 @@ func TestRunAccessCheck(t *testing.T) {
 
 					return &http.Response{
 							StatusCode: http.StatusOK,
-							Body: ioutil.NopCloser(bytes.NewBufferString(
+							Body: io.NopCloser(bytes.NewBufferString(
 								fmt.Sprintf(`{"kind":"SelfSubjectAccessReview","apiVersion":"authorization.k8s.io/v1","status":{"allowed":%v}}`, test.allowed),
 							)),
 						},
@@ -206,7 +206,7 @@ func TestRunAccessList(t *testing.T) {
 			Client: fake.CreateHTTPClient(func(req *http.Request) (*http.Response, error) {
 				switch req.URL.Path {
 				case "/apis/authorization.k8s.io/v1/selfsubjectrulesreviews":
-					body := ioutil.NopCloser(bytes.NewReader([]byte(runtime.EncodeOrDie(codec, getSelfSubjectRulesReview()))))
+					body := io.NopCloser(bytes.NewReader([]byte(runtime.EncodeOrDie(codec, getSelfSubjectRulesReview()))))
 					return &http.Response{StatusCode: http.StatusOK, Body: body}, nil
 				default:
 					t.Fatalf("unexpected request: %#v\n%#v", req.URL, req)

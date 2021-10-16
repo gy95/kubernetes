@@ -132,7 +132,7 @@ func (c *Client) Send(ctx context.Context, request *http.Request) (*http.Respons
 
 	bodyBytes, _ := ioutil.ReadAll(response.Body)
 	defer func() {
-		response.Body = ioutil.NopCloser(bytes.NewBuffer(bodyBytes))
+		response.Body = io.NopCloser(bytes.NewBuffer(bodyBytes))
 	}()
 
 	bodyString := string(bodyBytes)
