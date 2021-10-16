@@ -58,7 +58,7 @@ func TestSafeFormatAndMount(t *testing.T) {
 	if runtime.GOOS == "darwin" || runtime.GOOS == "windows" {
 		t.Skipf("not supported on GOOS=%s", runtime.GOOS)
 	}
-	mntDir, err := ioutil.TempDir(os.TempDir(), "mount")
+	mntDir, err := os.MkdirTemp(os.TempDir(), "mount")
 	if err != nil {
 		t.Fatalf("failed to create tmp dir: %v", err)
 	}

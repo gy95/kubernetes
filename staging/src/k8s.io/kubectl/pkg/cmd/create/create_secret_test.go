@@ -564,7 +564,7 @@ func setupSecretEnvFile(lines [][]string) func(*testing.T, *CreateSecretOptions)
 
 func setupSecretBinaryFile(data []byte) func(*testing.T, *CreateSecretOptions) func() {
 	return func(t *testing.T, secretOptions *CreateSecretOptions) func() {
-		tmp, _ := ioutil.TempDir("", "")
+		tmp, _ := os.MkdirTemp("", "")
 		files := secretOptions.FileSources
 		for i, file := range files {
 			f := tmp + "/" + file
