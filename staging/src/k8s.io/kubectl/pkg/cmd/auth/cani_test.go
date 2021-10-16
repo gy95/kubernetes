@@ -138,7 +138,7 @@ func TestRunAccessCheck(t *testing.T) {
 						t.Errorf("%s: expected %v, got %v", test.name, expectPath, req.URL.Path)
 						return nil, nil
 					}
-					bodyBits, err := ioutil.ReadAll(req.Body)
+					bodyBits, err := io.ReadAll(req.Body)
 					if err != nil {
 						t.Errorf("%s: %v", test.name, err)
 						return nil, nil

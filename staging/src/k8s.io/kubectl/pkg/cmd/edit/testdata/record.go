@@ -85,7 +85,7 @@ func main() {
 			record = true
 		}
 
-		body, err := ioutil.ReadAll(req.Body)
+		body, err := io.ReadAll(req.Body)
 		checkErr(err)
 
 		switch m, p := req.Method, req.URL.Path; {
@@ -120,7 +120,7 @@ func main() {
 			checkErr(err)
 			defer resp.Body.Close()
 
-			bodyOut, err := ioutil.ReadAll(resp.Body)
+			bodyOut, err := io.ReadAll(resp.Body)
 			checkErr(err)
 
 			for k, vs := range resp.Header {

@@ -77,7 +77,7 @@ func shellOut(sendStdin, script string) {
 	stdin.Write([]byte(sendStdin))
 	stdin.Close()
 
-	out, err := ioutil.ReadAll(stdout)
+	out, err := io.ReadAll(stdout)
 	if err != nil {
 		log.Fatalf("Failed to execute %v: %v, err: %v", script, string(out), err)
 	}

@@ -97,7 +97,7 @@ func TestEdit(t *testing.T) {
 
 		body := []byte{}
 		if req.Body != nil {
-			body, err = ioutil.ReadAll(req.Body)
+			body, err = io.ReadAll(req.Body)
 			if err != nil {
 				t.Fatalf("%s, step %d: %v", name, i, err)
 			}

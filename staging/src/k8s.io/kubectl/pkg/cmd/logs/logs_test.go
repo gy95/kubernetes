@@ -839,7 +839,7 @@ type responseWrapperMock struct {
 }
 
 func (r *responseWrapperMock) DoRaw(context.Context) ([]byte, error) {
-	data, _ := ioutil.ReadAll(r.data)
+	data, _ := io.ReadAll(r.data)
 	return data, r.err
 }
 
